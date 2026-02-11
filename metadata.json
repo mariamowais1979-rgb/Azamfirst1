@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Luxura Wallpapers - Karachi AI Studio",
+  "description": "A premium landing page and AI-powered room visualizer for a luxury wallpaper business in Karachi, Pakistan.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
